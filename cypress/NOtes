@@ -1,0 +1,11 @@
+Why one file error breaks the whole project?
+
+In Cucumber, step definition files are global
+
+That means:
+
+Cypress loads ALL step files first
+Then it tries to match steps from feature files
+
+--for execution 
+npx cypress open  --spec "cypress/e2e/login.feature"  
